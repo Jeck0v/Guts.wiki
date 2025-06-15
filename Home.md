@@ -13,7 +13,7 @@ It’s at the same time:
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 Every time you finish a feature, take a few minutes to document it.  
 The goal is simple: help others (and your future self) quickly understand **what your code does and why**.
@@ -28,7 +28,7 @@ By breaking things down and explaining them in simple terms, you make the projec
 
 ---
 
-## ✅ Tests
+## Tests
 
 Don’t forget to write or update **integration tests** when you add a new feature.  
 They ensure everything keeps working as expected as the project evolves.
