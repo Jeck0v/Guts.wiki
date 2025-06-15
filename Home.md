@@ -1,6 +1,6 @@
 # <p align="center">Rebuilding Our Own Git</p>
 
-> We're rebuilding Git, in Rust, **from scratch**. From zero to expert: **From Zero to Hero**.
+> We're rebuilding Git, in Rust, **from scratch**. **From Zero to Hero**.
 
 By reimplementing Git’s core features in Rust, we’re building **Guts**.  
 This project aims to reproduce both the **plumbing** and **porcelain** commands, with a strong focus on **performance**, **modularity**, and **code clarity**.
