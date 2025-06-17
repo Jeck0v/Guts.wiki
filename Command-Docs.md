@@ -1,1 +1,25 @@
-gy
+## How to run and test commands
+
+### Step 1: Compiling
+
+```bash
+cargo build --release
+```
+### Step 2: Path
+To simplify access, add the folder to your PATH (Adapt to your needs)
+
+```bash
+echo 'export PATH="$HOME/OneDrive/Bureau/Git-Rust/Guts/target/release:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+```
+This command adds the line to the end of your `~/.bashrc` file, so each time you open a terminal the folder containing `guts` will be in the PATH.
+`source ~/.bashrc` reloads the config immediately in the current session.
+
+---
+### Step 3: Test it !
+
+After that, you can simply type :
+```bash
+guts init
+guts hash-object README.md
+```
