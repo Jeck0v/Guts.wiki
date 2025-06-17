@@ -26,6 +26,8 @@ By breaking things down and explaining them in simple terms, you make the projec
 
 > 📌 **Documentation should be a reflex.** A short explanation is better than silence.
 
+If you do `cargo doc --open` you'll be able to display a customizable mini documentation of the code. it's therefore important to use `///` for certain parts of the code and `//` for normal comments.
+
 ---
 
 ## Tests
@@ -34,3 +36,4 @@ Don’t forget to write or update **integration tests** when you add a new featu
 They ensure everything keeps working as expected as the project evolves.
 
 > The further we go, the more important tests become. Treat them seriously. 💡
+
