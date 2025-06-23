@@ -17,9 +17,11 @@ This command adds the line to the end of your `~/.bashrc` file, so each time you
 
 ---
 ### Step 3: Test it !
+You can check this with `cargo test` or simply test cmd in your terminal.
 
 After that, you can simply type :
 ```bash
 guts init
 guts hash-object README.md
+guts cat-file
 ```
