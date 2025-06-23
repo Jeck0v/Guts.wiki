@@ -21,6 +21,7 @@ You can check this with `cargo test` or simply test cmd in your terminal.
 
 After that, you can simply type :
 ```bash
+guts help
 guts init
 guts hash-object README.md
 guts cat-file
