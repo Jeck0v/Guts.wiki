@@ -1,4 +1,6 @@
-## Windows - Chocolatery = https://community.chocolatey.org/packages/guts-wpkg/1.0.0
+## Windows - Chocolatery:
+
+https://community.chocolatey.org/packages/guts-wpkg/1.0.0
 
 ## Homebrew
 https://github.com/Oomaxime/homebrew-guts
@@ -13,7 +15,7 @@ Or use the installation script:
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Oomaxime/homebrew-guts/main/install.sh)"
 ```
 
-## 🚀 Usage
+### 🚀 Usage
 
 ```bash
 guts --help
