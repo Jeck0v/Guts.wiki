@@ -55,5 +55,6 @@ This is where you call up and configure the commands you created earlier.
 > 🧠 This is the graphical part of the project
 ---
 ### Summary
->`main.rs` is the controller, `cli.rs` analyzes user commands, `commands/` executes actions, and `core/` contains the real technical building blocks. <br>
+>`main.rs` is the controller, `cli.rs` analyzes user commands, `commands/` executes actions, and `core/` contains the real technical building blocks. And `terminal/` is just the grafical part of the project.
+<br>
 Everything is modular, testable and easy to evolve.
