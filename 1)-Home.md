@@ -27,7 +27,7 @@ By breaking things down and explaining them in simple terms, you make the projec
 
 > 📌 **Documentation should be a reflex.** A short explanation is better than silence.
 
-If you do `cargo doc --open` you'll be able to display a customizable mini documentation of the code. it's therefore important to use `///` for certain parts of the code and `//` for normal comments.
+If you do `cargo doc --open` you'll be able to display a customizable mini documentation of the code. it's therefore important to use `///` for certain parts of the code and `//` for normal comments. You can access it in target/doc/guts/index.html (after `cargo doc --open`)
 
 ---
 
