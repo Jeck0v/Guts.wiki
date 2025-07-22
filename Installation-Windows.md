@@ -32,4 +32,13 @@ guts cat-file
 ```
 </details>
 
+---
+
+<details>
+  <summary>Windows Installer</summary>
+
+### If you are using `our Windows installer`, simply follow the steps after installing our `Guts_Installer.exe`.
+
+</details>
+
 
