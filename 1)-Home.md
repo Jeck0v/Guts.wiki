@@ -22,7 +22,7 @@ The goal is simple: help others (and your future self) quickly understand **what
 - **Add a page** to the Wiki for each new feature.
 - **Create subpages** if needed, to go into implementation details.
 
-We’re not asking for a novel — just make the logic of your code **clear and accessible**.  
+We’re not asking for a novel just make the logic of your code **clear and accessible**.  
 By breaking things down and explaining them in simple terms, you make the project easier to maintain, refactor, and extend.
 
 > 📌 **Documentation should be a reflex.** A short explanation is better than silence.
