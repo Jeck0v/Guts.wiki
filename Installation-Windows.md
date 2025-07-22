@@ -1,5 +1,9 @@
 ## How to run and test commands
 
+
+<details>
+  <summary>Test Version</summary>
+
 ### Step 1: Compiling
 
 ```bash
@@ -9,7 +13,7 @@ cargo build --release
 To simplify access, add the folder to your PATH (Adapt to your needs)
 
 ```bash
-echo 'export PATH="$HOME/OneDrive/Bureau/Git-Rust/Guts/target/release:$PATH"' >> ~/.bashrc
+echo 'export PATH="$HOME/chemin-du-dossier/target/release:$PATH"' >> ~/.bashrc
 source ~/.bashrc
 ```
 This command adds the line to the end of your `~/.bashrc` file, so each time you open a terminal the folder containing `guts` will be in the PATH.
@@ -26,3 +30,6 @@ guts init
 guts hash-object README.md
 guts cat-file
 ```
+</details>
+
+
