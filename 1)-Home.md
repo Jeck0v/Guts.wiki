@@ -1,5 +1,12 @@
 # <p align="center">Rebuilding Our Own Git</p>
 
+## :busts_in_silhouette: Our Team:
+- [Arnaud Fischer - Jeck0v ](https://github.com/Jeck0v)
+- [Maxime Bidan - Max ](https://github.com/Oomaxime)
+- [Louis Dondey - Kae ](https://github.com/Kae134)
+- [Alexis Gontier - Algont ](https://github.com/Alexis-Gontier)
+<br>
+
 > We're rebuilding Git, in Rust, **from scratch**. **From Zero to Hero**.
 
 By reimplementing Git’s core features in Rust, we’re building **Guts**.  
