@@ -1,3 +1,14 @@
+## With Cargo
+```bash
+cargo clean
+```
+```bash
+cargo build
+```
+```bash
+cargo install --path .
+```
+
 ## Windows - Chocolatery:
 
 https://community.chocolatey.org/packages/guts-wpkg/1.0.0
