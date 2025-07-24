@@ -1,5 +1,9 @@
 Welcome to the Guts wiki!
 
+
+<details>
+<summary>Consigne</summary>
+
 ## 🛠 Plumbing Commands
 
 ### `git hash-object <file>` :white_check_mark:
@@ -116,3 +120,4 @@ Welcome to the Guts wiki!
 - Use AI if needed, but understand what you're coding.
 
 ---
+</details>
